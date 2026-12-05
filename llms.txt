@@ -1,0 +1,9 @@
+# /Islamabad event lights decoration&dj sound system/
+
+Canonical Origin: https://haseeb-demo.github.io/islamabad-event-lights-decoration-dj-sound-system
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/islamabad-event-lights-decoration-dj-sound-system/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/islamabad-event-lights-decoration-dj-sound-system/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/islamabad-event-lights-decoration-dj-sound-system/robots.txt): Crawler rules and permissions.
